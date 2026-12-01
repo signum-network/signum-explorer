@@ -257,7 +257,7 @@ if SENTRY_DSN:
 # UA-XXXXXXXXX-X
 GOOGLE_TRACKING_ID = os.environ.get("GOOGLE_TRACKING_ID")
 
-IPFS_GATEWAY = os.environ.get("IPFS_GATEWAY", "https://ipfs.io/ipfs/")
+IPFS_GATEWAY = os.environ.get("IPFS_GATEWAY", "https://apac.orbitor.dev/ipfs/")
 
 AD_BANNER_ENABLED = os.environ.get("AD_BANNER_ENABLED", False)
 AD_BANNER_IPFS_IMAGE = os.environ.get("AD_BANNER_IPFS_IMAGE", "QmQdf9a6jJvv2CaGLvM1x9WSnpMDgzxFzE3VVWBBU4mnAe")
