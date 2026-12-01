@@ -26,8 +26,8 @@ Network Difficulty: {% if blocks %}{%  with blocks|first as last_block %}
     </div>
     <div class="card card-search mb-4 border-0">
       <div class="card-body d-flex">
-         {% if 'AD_BANNER_ENABLED'|env %}
-         <a href="https://donations.angis.zone" target="_blank"><img src="https://ipfs.io/ipfs/QmQdf9a6jJvv2CaGLvM1x9WSnpMDgzxFzE3VVWBBU4mnAe" class="img-fluid img-responsive my-auto mx-auto"></a>
+         {% if ad_banner_enabled %}
+         <a href="{{ ad_banner_link }}" target="_blank"><img src="{{ ipfs_gateway }}{{ ad_banner_ipfs_image }}" class="img-fluid img-responsive my-auto mx-auto"></a>
          {% endif %}
       </div>
     </div>
