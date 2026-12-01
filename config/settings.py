@@ -259,6 +259,10 @@ GOOGLE_TRACKING_ID = os.environ.get("GOOGLE_TRACKING_ID")
 
 IPFS_GATEWAY = os.environ.get("IPFS_GATEWAY", "https://ipfs.io/ipfs/")
 
+AD_BANNER_ENABLED = os.environ.get("AD_BANNER_ENABLED", False)
+AD_BANNER_IPFS_IMAGE = os.environ.get("AD_BANNER_IPFS_IMAGE", "QmQdf9a6jJvv2CaGLvM1x9WSnpMDgzxFzE3VVWBBU4mnAe")
+AD_BANNER_LINK = os.environ.get("AD_BANNER_LINK", " ")
+
 DEFAULT_P2P_PORT = int(os.environ.get("DEFAULT_P2P_PORT", 8123))
 DEFAULT_API_V1_PORT = int(os.environ.get("DEFAULT_API_V1_PORT", 8125))
 
